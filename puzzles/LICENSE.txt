@@ -1,0 +1,6 @@
+Puzzle data in this folder comes from the Lichess puzzle database
+(https://database.lichess.org/#puzzles), released under Creative Commons CC0.
+
+Filtered by scripts/build-puzzles.ts: rating 400-1800, popularity >= 80,
+plays >= 500, sampled evenly across 100-point rating buckets.
+Every puzzle line was checked for legality with chess.js.

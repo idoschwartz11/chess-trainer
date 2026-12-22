@@ -1,0 +1,56 @@
+{
+  "source": "lichess_db_puzzle.csv.zst",
+  "builtAt": "2026-12-21T17:21:32.260Z",
+  "themes": {
+    "hangingPiece": {
+      "count": 2000,
+      "minRating": 400,
+      "maxRating": 1800
+    },
+    "fork": {
+      "count": 2000,
+      "minRating": 400,
+      "maxRating": 1799
+    },
+    "pin": {
+      "count": 2000,
+      "minRating": 400,
+      "maxRating": 1800
+    },
+    "skewer": {
+      "count": 2000,
+      "minRating": 465,
+      "maxRating": 1800
+    },
+    "discoveredAttack": {
+      "count": 2000,
+      "minRating": 401,
+      "maxRating": 1799
+    },
+    "doubleCheck": {
+      "count": 2000,
+      "minRating": 414,
+      "maxRating": 1800
+    },
+    "trappedPiece": {
+      "count": 2000,
+      "minRating": 541,
+      "maxRating": 1800
+    },
+    "mateIn1": {
+      "count": 2000,
+      "minRating": 400,
+      "maxRating": 1800
+    },
+    "mateIn2": {
+      "count": 2000,
+      "minRating": 400,
+      "maxRating": 1800
+    },
+    "backRankMate": {
+      "count": 2000,
+      "minRating": 400,
+      "maxRating": 1800
+    }
+  }
+}
