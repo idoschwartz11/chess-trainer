@@ -66,6 +66,11 @@
       "count": 1367,
       "minRating": 874,
       "maxRating": 1800
+    },
+    "brilliant": {
+      "count": 2000,
+      "minRating": 400,
+      "maxRating": 1799
     }
   }
 }
