@@ -1,6 +1,6 @@
 {
   "source": "lichess_db_puzzle.csv.zst",
-  "builtAt": "2026-12-21T17:21:32.260Z",
+  "builtAt": "2026-12-23T11:51:28.108Z",
   "themes": {
     "hangingPiece": {
       "count": 2000,
@@ -50,6 +50,21 @@
     "backRankMate": {
       "count": 2000,
       "minRating": 400,
+      "maxRating": 1800
+    },
+    "mateIn3": {
+      "count": 2000,
+      "minRating": 400,
+      "maxRating": 1800
+    },
+    "mateIn4": {
+      "count": 2000,
+      "minRating": 400,
+      "maxRating": 1800
+    },
+    "mateIn5": {
+      "count": 1367,
+      "minRating": 874,
       "maxRating": 1800
     }
   }
